@@ -102,7 +102,7 @@ https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms
 // 템플릿 인자로 교체 : policy base design ( C++ Idioms )
 //					   std::vector<int, debug_alloc<int>> 예제!!!
 //					   STL 이 대부분 이방식으로 설계..!
-```
+
 
 // 디자인 패턴의 핵심 2.
 // => 공통의 기반 클래스를 만들어서 재귀적인 포함을 사용하는 경우가 많습니다.
@@ -113,3 +113,4 @@ https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms
 // 
 // composite : 복합객체를 만들기 위해 재귀적 포함을 사용
 // decorator : 객체에 동적으로 기능을 추가하기 위해서 재귀적인 포함을 사용
+```
