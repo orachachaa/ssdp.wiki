@@ -82,6 +82,7 @@ public:
 https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms
 
 ## 오전 정리
+```
 // 정리
 
 // 디자인 패턴의 핵심 #1
@@ -101,3 +102,4 @@ https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms
 // 템플릿 인자로 교체 : policy base design ( C++ Idioms )
 //					   std::vector<int, debug_alloc<int>> 예제!!!
 //					   STL 이 대부분 이방식으로 설계..!
+```
