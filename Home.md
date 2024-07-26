@@ -114,3 +114,9 @@ https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms
 // composite : 복합객체를 만들기 위해 재귀적 포함을 사용
 // decorator : 객체에 동적으로 기능을 추가하기 위해서 재귀적인 포함을 사용
 ```
+
+
+# 여러 계층으로 클래스가 상속 받았을 때 상위 class를 type을 알아오는 방법
+C++의 경우는 별도의 정보가 없기 때문에 메뉴얼을 참고해야하고,
+C#이나 JAVA의 경우는 관련 정보가 저장되어 있어 확인이 가능.
+C#의 경우는 [Object.GetType()](https://learn.microsoft.com/ko-kr/dotnet/api/system.object.gettype?view=net-8.0);
